@@ -1,5 +1,5 @@
 /* ========== EKHANE BODLAN: Join link, email, launch date ========== */
-const DOWNLOAD = "https://github.com/bornoblaze/bornoblaze.github.io/releases/download/v1.6/BornoBlaze-Public-Setup.exe";
+const DOWNLOAD = "https://github.com/bornoblaze/bornoblaze.github.io/releases/download/v1.6/BornoBlaze-Setup.exe";
 const JOIN = "https://www.facebook.com/najimhossain.mana",
   LAUNCH = new Date("2027-01-21T12:00:00+06:00");
 const $ = (s) => document.querySelectorAll(s),
