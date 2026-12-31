@@ -1,0 +1,142 @@
+/* Original ZIP header and hero design, scoped to the merged page. */
+.site-merged .site-header{height:92px;max-width:1600px;margin:auto;padding:0 clamp(28px,6vw,96px);display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid rgba(168,190,255,.10);background:linear-gradient(180deg,rgba(3,12,31,.36),rgba(3,12,31,.06))}
+.site-merged .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:27px;font-weight:800;letter-spacing:-1.2px;white-space:nowrap}
+.site-merged .brand b{color:#ff8a00}
+.site-merged .brand-mark{width:43px;height:52px;filter:drop-shadow(0 0 12px rgba(255,125,0,.22))}
+.site-merged .main-nav{display:flex;align-items:center;gap:8px;padding:7px;border:1px solid rgba(161,184,255,.18);border-radius:999px;background:rgba(6,18,48,.46);backdrop-filter:blur(14px)}
+.site-merged .nav-link{position:relative;padding:12px 17px;border-radius:999px;color:#e6edff;text-decoration:none;font-size:13px;font-weight:650;white-space:nowrap;transition:.2s}
+.site-merged .nav-link:hover,.site-merged .nav-link.active{background:rgba(255,255,255,.11);color:#ffb329}
+.site-merged .nav-link.active:after{content:"";position:absolute;left:18px;right:18px;bottom:-8px;height:3px;border-radius:4px;background:linear-gradient(90deg,#ffb000,#ff6500)}
+.site-merged .nav-icon{font-size:17px;margin-right:6px}
+.site-merged .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:750;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.site-merged .button:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,132,0,.24)}
+.site-merged .button-primary{color:#10182c;background:linear-gradient(110deg,#ffb900,#ff7900);box-shadow:0 7px 22px rgba(255,112,0,.22);border:1px solid rgba(255,211,93,.7)}
+.site-merged .header-download{padding:13px 22px;font-size:13px}
+.site-merged .arrow{font-size:19px;line-height:0}
+.site-merged .windows-icon{display:grid;grid-template-columns:repeat(2,9px);grid-template-rows:repeat(2,9px);gap:2px;transform:skewY(-5deg)}
+.site-merged .windows-icon i{display:block;background:#11182b}
+.site-merged .menu-toggle{display:none;background:none;border:0;padding:8px}
+.site-merged .menu-toggle span{display:block;width:24px;height:2px;margin:5px;background:#fff;border-radius:3px}
+.site-merged .hero{position:relative;max-width:1600px;min-height:430px;margin:auto;padding:44px clamp(28px,6vw,96px) 28px;display:flex;align-items:flex-start}
+.site-merged .hero-copy{position:relative;z-index:2;width:min(520px,48%)}
+.site-merged .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border:1px solid rgba(255,177,62,.68);border-radius:999px;background:rgba(5,17,43,.53);box-shadow:0 0 18px rgba(255,133,0,.08);font-size:13px;font-weight:700;color:#f6f7ff}
+.site-merged .bolt{font-size:22px;color:#ff9a00;line-height:1}
+.site-merged .top-stage h1{margin:13px 0 12px;font-family:"Hind Siliguri",sans-serif;font-size:clamp(54px,6vw,88px);line-height:.99;letter-spacing:-2.5px;font-weight:700;text-shadow:0 4px 22px rgba(0,0,0,.24)}
+.site-merged .top-stage h1 span,.site-merged .top-stage h1 strong{display:block}
+.site-merged .top-stage h1 strong{color:#ff8a00;font-weight:700;margin-top:4px}
+.site-merged .hero-description{max-width:430px;margin:19px 0 23px;color:#e1e8f8;font-family:"Hind Siliguri",sans-serif;font-size:18px;line-height:1.48;text-shadow:0 2px 10px #06132f}
+.site-merged .hero-description b{color:#fff}
+.site-merged .hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.site-merged .button-large{min-height:54px;padding:0 24px;font-size:14px}
+.site-merged .button-outline{border:1px solid rgba(162,184,255,.55);background:rgba(4,14,39,.56);color:#f2f5ff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.03);backdrop-filter:blur(8px)}
+.site-merged .button-outline:hover{background:rgba(22,44,87,.78)}
+.site-merged .play-icon{font-size:17px;color:#fff}
+.site-merged .floating-letters{position:absolute;left:38%;top:44px;width:38%;height:280px;pointer-events:none}
+.site-merged .letter{position:absolute;font-family:"Hind Siliguri",sans-serif;font-size:48px;font-weight:600;color:rgba(198,211,255,.42);text-shadow:0 0 24px rgba(140,168,255,.22);animation:hero-drift 7s ease-in-out infinite}
+.site-merged .letter-a{left:20%;top:5%}
+.site-merged .letter-ka{left:2%;top:34%;animation-delay:-2s}
+.site-merged .letter-ba{left:45%;top:46%;animation-delay:-4s}
+.site-merged .letter-ga{left:29%;top:73%;animation-delay:-1s}
+.site-merged .letter-sha{left:67%;top:55%;animation-delay:-3s}
+.site-merged .hero-note{position:absolute;right:clamp(50px,9vw,145px);top:38px;font-family:"Hind Siliguri",sans-serif;font-size:24px;line-height:1.2;color:#fff;transform:rotate(-7deg);text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.site-merged .hero-note i{display:block;width:145px;height:15px;margin:8px 0 0 25px;border-top:4px solid #ff8a00;border-radius:50%;transform:rotate(-7deg)}
+@keyframes hero-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(min-width:1500px){.site-merged .hero{min-height:475px;padding-top:55px}
+.site-merged .feature-card{min-height:122px}
+.site-merged .roadmap{margin-top:32px}}
+@media(max-width:1100px){.site-merged .site-header{gap:14px}
+.site-merged .brand{font-size:23px}
+.site-merged .main-nav{gap:0}
+.site-merged .nav-link{padding:11px 10px;font-size:12px}
+.site-merged .header-download{padding:12px 16px}
+.site-merged .hero-copy{width:55%}
+.site-merged .hero-note{right:6%;font-size:20px}
+.site-merged .feature-grid{gap:12px}
+.site-merged .feature-card{gap:12px;padding:14px}
+.site-merged .feature-icon{width:55px;height:55px;flex-basis:55px;font-size:48px}
+.site-merged .feature-copy b{font-size:13px}
+.site-merged .feature-copy small{font-size:11px}
+.site-merged .roadmap{grid-template-columns:250px 1fr;gap:18px}}
+@media(max-width:780px){.site-merged .site-header{height:76px;padding:0 22px}
+.site-merged .brand{font-size:21px}
+.site-merged .brand-mark{width:35px;height:44px}
+.site-merged .menu-toggle{display:block;margin-left:auto}
+.site-merged .main-nav{display:none;position:absolute;top:68px;left:18px;right:18px;z-index:10;flex-direction:column;align-items:stretch;border-radius:18px;background:rgba(3,13,38,.97);padding:10px}
+.site-merged .main-nav.open{display:flex}
+.site-merged .nav-link{padding:13px 16px}
+.site-merged .nav-link.active:after{display:none}
+.site-merged .header-download{font-size:0;padding:12px 15px}
+.site-merged .header-download .windows-icon{margin:0}
+.site-merged .header-download .arrow{display:none}
+.site-merged .hero{min-height:510px;padding:40px 24px 25px;align-items:flex-start}
+.site-merged .hero-copy{width:min(560px,100%)}
+.site-merged .top-stage h1{font-size:clamp(49px,11vw,72px)}
+.site-merged .hero-description{font-size:16px;max-width:440px}
+.site-merged .hero-note{display:none}
+.site-merged .floating-letters{left:48%;top:70px;width:50%;opacity:.65}
+.site-merged .feature-grid{grid-template-columns:1fr;padding:0 22px;gap:12px}
+.site-merged .feature-card{min-height:94px}
+.site-merged .roadmap{margin-top:22px;padding:20px 22px;grid-template-columns:1fr;gap:20px}
+.site-merged .roadmap-intro{border-right:0;border-bottom:1px solid rgba(148,176,255,.28);padding-bottom:14px;min-height:auto}
+.site-merged .roadmap-track{padding:0 0 4px}
+.site-merged .milestone{min-width:0}
+.site-merged .milestone small{font-size:9px;white-space:normal}
+.site-merged .site-footer{padding:20px 22px;flex-wrap:wrap;justify-content:center;text-align:center}
+.site-merged .footer-left{width:100%;justify-content:center;flex-wrap:wrap}
+.site-merged .footer-love{order:3;width:100%}
+.site-merged .footer-links{justify-content:center}}
+@media(max-width:430px){.site-merged .hero{min-height:485px}
+.site-merged .eyebrow{font-size:11px}
+.site-merged .hero-actions{gap:10px}
+.site-merged .button-large{min-height:49px;padding:0 15px;font-size:12px}
+.site-merged .hero-description{font-size:15px}
+.site-merged .floating-letters{left:44%;opacity:.35}
+.site-merged .feature-copy b{font-size:13px}
+.site-merged .feature-copy small{font-size:10px}
+.site-merged .roadmap-track{gap:6px}
+.site-merged .milestone b{font-size:12px}
+.site-merged .milestone small{font-size:8px}
+.site-merged .roadmap-line{left:5%;right:5%}}
+@media(prefers-reduced-motion:reduce){.site-merged *,.site-merged *::before,.site-merged *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* ZIP's original Howrah Bridge header background, limited to the new banner. */
+.site-merged .top-stage {position:relative;isolation:isolate;background:#06132f;--white:#f7f8ff;color:#f7f8ff;overflow:hidden}
+.site-merged .top-stage .backdrop,.site-merged .top-stage .shade{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.site-merged .top-stage .backdrop{background:url("howrah-bg.webp") center 42%/cover no-repeat}
+.site-merged .top-stage .shade{z-index:-1;background:linear-gradient(90deg,rgba(2,10,29,.96) 0%,rgba(3,13,37,.88) 29%,rgba(3,13,37,.34) 58%,rgba(3,13,37,.08) 100%),linear-gradient(180deg,rgba(2,9,26,.48) 0%,rgba(2,9,26,.08) 40%,rgba(3,12,34,.86) 94%,#120714 100%)}
+.site-merged .site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;max-width:none;background:rgba(3,12,31,.96);border-bottom:1px solid rgba(168,190,255,.18);padding-inline:clamp(22px,3vw,60px);font-family:Inter,"Hind Siliguri",sans-serif}
+.site-merged .site-header .brand{font-family:Inter,"Hind Siliguri",sans-serif;font-size:24px;letter-spacing:-.8px;gap:10px}
+.site-merged .site-header .brand-mark{object-fit:contain;width:46px;height:46px;background:#111;border-radius:12px;padding:0}
+.site-merged .site-header .main-nav{width:auto;visibility:visible;clip-path:none;gap:2px}
+.site-merged .site-header .main-nav .nav-link{border:0;box-shadow:none;background:transparent;color:#e6edff;opacity:1;transform:none;padding:11px 12px;font:650 13px Inter,"Hind Siliguri",sans-serif;border-radius:999px;transition:background .2s,color .2s;text-align:center}
+.site-merged .site-header .main-nav .nav-link:hover,.site-merged .site-header .main-nav .nav-link.active{background:rgba(255,255,255,.11);color:#ffb329}
+.site-merged .site-header .main-nav .join-link{color:#ffb329}
+.site-merged .top-stage .hero{text-align:left;font-family:Inter,"Hind Siliguri",sans-serif;min-height:480px;padding-top:58px}
+.site-merged .top-stage h1{background:none;color:#f7f8ff;animation:none;-webkit-background-clip:border-box;background-clip:border-box}
+.site-merged .top-stage h1 strong{color:#ff8a00}
+.site-merged .top-stage .hero-description{margin:19px 0 23px;color:#e1e8f8}
+.site-merged .development-status{text-align:center;padding:38px 6% 54px}
+.site-merged .development-status p{max-width:580px;margin:16px auto;color:var(--m)}
+.site-merged .development-status .lab p{color:#fff}
+.site-merged .development-status .time{margin:0 auto}
+.site-merged .development-status .time div{min-width:0;flex:0 1 90px}
+@media(max-width:1260px){
+ .site-merged .site-header{height:76px;padding:0 22px}
+ .site-merged .site-header .brand{font-size:21px}
+ .site-merged .site-header .menu-toggle{display:block;margin-left:auto;cursor:pointer}
+ .site-merged .site-header .main-nav{display:none;position:absolute;top:calc(100% + 7px);left:18px;right:18px;z-index:20;flex-direction:column;align-items:stretch;border-radius:18px;background:rgba(3,13,38,.98);padding:10px;gap:2px}
+ .site-merged .site-header .main-nav.open{display:flex}
+ .site-merged .site-header .main-nav .nav-link{padding:12px 16px}
+ .site-merged .site-header .nav-link.active:after{display:none}
+ .site-merged .site-header .header-download{font-size:0;padding:12px 15px}
+ .site-merged .site-header .header-download .arrow{display:none}
+}
+@media(max-width:780px){
+ .site-merged .top-stage .hero{min-height:450px;padding:40px 24px 34px}
+ .site-merged .top-stage .backdrop{background-position:62% center}
+ .site-merged .top-stage .shade{background:linear-gradient(90deg,rgba(2,10,29,.92),rgba(3,13,37,.55)),linear-gradient(0deg,#120714,transparent 30%)}
+ .site-merged .site-header .brand-mark{width:38px;height:38px}
+ .site-merged .site-header{gap:10px;padding:0 17px}
+ .site-merged .development-status{padding-top:24px}
+}
+@media(max-width:380px){.site-merged .site-header .brand{font-size:18px;gap:6px}.site-merged .site-header .brand-mark{width:33px;height:33px}.site-merged .site-header .header-download{padding:10px}.site-merged .top-stage h1{font-size:clamp(40px,11vw,49px)}}
+@media(prefers-reduced-motion:reduce){#splash{display:none!important}.site-merged .rv{opacity:1;transform:none}}
